@@ -1,5 +1,5 @@
 
-At the bottom of your `config/initilizers/geocoder.rb`, copy/paste the following code:
+At the bottom of your `config/initializers/geocoder.rb`, copy/paste the following code:
 
 ```ruby
 # Provide a hardcoded ip of 1.2.3.4 when in developmnt/test and the ip address resolves as localhost
