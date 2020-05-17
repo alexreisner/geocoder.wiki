@@ -14,7 +14,12 @@ if %w(development test).include? Rails.env
           ip_candidate
         end
       end
-      alias_method_chain :geocoder_spoofable_ip, :localhost_override
+      
+      # alias_method_chain is deprecated
+      # alias_method_chain :geocoder_spoofable_ip, :localhost_override
+
+      alias_method :geocoder_spoofable_ip_without_localhost_override, :geocoder_spoofable_ip
+      alias_method :geocoder_spoofable_ip, :geocoder_spoofable_ip_with_localhost_override
     end
   end
 end
